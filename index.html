@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rofyda Elghadban | Software Engineer</title>
+    <meta name="description" content="Portfolio of Rofyda Elghadban, a Software Engineer and Competitive Programmer specializing in full-stack development.">
+    <!-- Fonts: Outfit for Modern/Friendly UI, Fira Code for Terminal -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <!-- Feather Icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+</head>
+<body class="bg-space-dark text-slate-300 font-outfit overflow-x-hidden selection-vibrant relative">
+    
+    <!-- Lively Animated Background Orbs -->
+    <div class="fixed inset-0 z-0 overflow-hidden pointer-events-none">
+        <div class="gradient-orb orb-1"></div>
+        <div class="gradient-orb orb-2"></div>
+        <div class="gradient-orb orb-3"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 transition-all duration-500 bg-space-dark/60 backdrop-blur-md border-b border-white/5" id="navbar">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-white tracking-wide flex items-center gap-2 group">
+                <div class="w-8 h-8 rounded-lg bg-gradient-to-tr from-violet-600 to-cyan-400 flex items-center justify-center text-sm shadow-[0_0_15px_rgba(139,92,246,0.5)] group-hover:scale-110 transition-transform">
+                    R
+                </div>
+                Rofyda
+            </a>
+            <div class="hidden md:flex space-x-8 text-sm font-medium">
+                <a href="#about" class="nav-link text-slate-300 hover:text-white transition-colors relative group">
+                    About <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-violet-500 to-cyan-400 transition-all duration-300 group-hover:w-full rounded-full"></span>
+                </a>
+                <a href="#skills" class="nav-link text-slate-300 hover:text-white transition-colors relative group">
+                    Skills <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-violet-500 to-cyan-400 transition-all duration-300 group-hover:w-full rounded-full"></span>
+                </a>
+                <a href="#experience" class="nav-link text-slate-300 hover:text-white transition-colors relative group">
+                    Experience <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-violet-500 to-cyan-400 transition-all duration-300 group-hover:w-full rounded-full"></span>
+                </a>
+                <a href="#projects" class="nav-link text-slate-300 hover:text-white transition-colors relative group">
+                    Projects <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-violet-500 to-cyan-400 transition-all duration-300 group-hover:w-full rounded-full"></span>
+                </a>
+                <a href="#contact" class="nav-link text-slate-300 hover:text-white transition-colors relative group">
+                    Contact <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-violet-500 to-cyan-400 transition-all duration-300 group-hover:w-full rounded-full"></span>
+                </a>
+            </div>
+            <!-- Mobile Menu Button -->
+            <button class="md:hidden text-white hover:text-cyan-400 transition-colors p-2" id="mobile-menu-btn">
+                <i data-feather="menu"></i>
+            </button>
+        </div>
+    </nav>
+
+    <main class="relative z-10">
+        <!-- Hero Section -->
+        <section id="hero" class="relative min-h-screen flex items-center justify-center pt-20">
+            <div class="container mx-auto px-6 relative z-10 flex flex-col items-center animate-bounce-in">
+                
+                <div class="inline-flex items-center gap-2 px-5 py-2 border border-white/10 rounded-full text-sm font-medium mb-8 bg-white/5 backdrop-blur-md shadow-glass hover:bg-white/10 transition-colors cursor-default">
+                    <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse-glow"></span> 
+                    <span class="text-slate-200">Open to new opportunities</span>
+                </div>
+                
+                <h1 class="text-5xl md:text-7xl lg:text-8xl font-bold text-white mb-6 text-center tracking-tight">
+                    Hi, I'm <span class="text-gradient-vibrant">Rofyda</span>
+                </h1>
+                
+                <!-- Typing Effect Container -->
+                <div class="text-2xl md:text-3xl font-medium text-slate-400 mb-10 h-10 flex items-center justify-center">
+                    <span id="typed-text" class="text-white"></span>
+                    <span class="typing-cursor text-cyan-400">|</span>
+                </div>
+                
+                <p class="text-lg md:text-xl text-slate-400 max-w-2xl text-center mb-12 leading-relaxed">
+                    A passionate developer who loves turning complex problems into beautiful, highly efficient code.
+                </p>
+
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#projects" class="btn-vibrant group">
+                        <span>View My Work</span>
+                        <i data-feather="arrow-right" class="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform inline"></i>
+                    </a>
+                    <a href="https://drive.google.com/file/d/1cW9vGeXznG6uIgoBzp62lTckx9RBiMgA/view?usp=sharing" target="_blank" class="btn-glass group">
+                        <i data-feather="file-text" class="w-5 h-5 mr-2 group-hover:-translate-y-1 transition-transform"></i>
+                        <span>Resume</span>
+                    </a>
+                </div>
+                
+                <div class="mt-16 flex gap-6">
+                    <a href="https://github.com/RofydaElghadban" target="_blank" class="social-icon"><i data-feather="github" class="w-6 h-6"></i></a>
+                    <a href="https://www.linkedin.com/in/RofydaElghadban/" target="_blank" class="social-icon"><i data-feather="linkedin" class="w-6 h-6"></i></a>
+                    <a href="mailto:rofydaelghadban@gmail.com" class="social-icon"><i data-feather="mail" class="w-6 h-6"></i></a>
+                </div>
+            </div>
+            
+            <a href="#about" class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce text-slate-400 hover:text-cyan-400 transition-colors">
+                <i data-feather="chevron-down" class="w-8 h-8"></i>
+            </a>
+        </section>
+
+        <!-- About Section (Vibrant Editor) -->
+        <section id="about" class="py-24 relative">
+            <div class="container mx-auto px-6">
+                <div class="grid lg:grid-cols-2 gap-16 items-center">
+                    <div class="space-y-6 reveal-left">
+                        <h2 class="text-3xl md:text-5xl font-bold text-white mb-2">
+                            Passionate About <br><span class="text-gradient-vibrant">Problem Solving</span>
+                        </h2>
+                        <p class="text-slate-300 text-lg leading-relaxed">
+                            Graduating with Honors in Computer Science from Suez Canal University. I build full-stack web applications and thrive in competitive programming environments.
+                        </p>
+                        
+                        <div class="grid grid-cols-2 gap-4 pt-6">
+                            <div class="glass-card p-4 rounded-2xl">
+                                <h3 class="text-3xl font-bold text-cyan-400 mb-1">1000+</h3>
+                                <p class="text-sm text-slate-400 font-medium">Codeforces Problems</p>
+                            </div>
+                            <div class="glass-card p-4 rounded-2xl">
+                                <h3 class="text-3xl font-bold text-pink-400 mb-1">2025</h3>
+                                <p class="text-sm text-slate-400 font-medium">ECPC Finalist</p>
+                            </div>
+                            <div class="glass-card p-4 rounded-2xl">
+                                <h3 class="text-3xl font-bold text-violet-400 mb-1">Top 5</h3>
+                                <p class="text-sm text-slate-400 font-medium">Graduation Project</p>
+                            </div>
+                            <div class="glass-card p-4 rounded-2xl">
+                                <h3 class="text-3xl font-bold text-emerald-400 mb-1">100%</h3>
+                                <p class="text-sm text-slate-400 font-medium">NTI MEAN Stack</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Vibrant VS Code Style Window -->
+                    <div class="code-editor reveal-right shadow-2xl rounded-2xl overflow-hidden border border-white/10 bg-[#0d1117] relative z-10" style="transition-delay: 100ms;">
+                        <!-- Editor Header -->
+                        <div class="bg-[#161b22] px-4 py-3 flex items-center border-b border-white/5">
+                            <div class="flex gap-2">
+                                <div class="w-3 h-3 rounded-full bg-[#ff5f56]"></div>
+                                <div class="w-3 h-3 rounded-full bg-[#ffbd2e]"></div>
+                                <div class="w-3 h-3 rounded-full bg-[#27c93f]"></div>
+                            </div>
+                            <div class="mx-auto text-xs font-medium text-slate-400 font-outfit flex items-center gap-2">
+                                <i data-feather="file" class="w-3 h-3 text-cyan-400"></i> rofyda.js
+                            </div>
+                        </div>
+                        <!-- Editor Body -->
+                        <div class="p-6 font-fira text-sm sm:text-base leading-relaxed overflow-x-auto">
+                            <div class="code-line"><span class="text-pink-400">const</span> <span class="text-blue-400">developer</span> <span class="text-cyan-300">=</span> {</div>
+                            <div class="code-line pl-4"><span class="text-slate-300">name:</span> <span class="text-emerald-300">'Rofyda Elghadban'</span>,</div>
+                            <div class="code-line pl-4"><span class="text-slate-300">role:</span> <span class="text-emerald-300">'Software Engineer'</span>,</div>
+                            <div class="code-line pl-4"><span class="text-slate-300">passion:</span> <span class="text-emerald-300">'Algorithms & Logic'</span>,</div>
+                            <div class="code-line pl-4"><span class="text-slate-300">skills:</span> [</div>
+                            <div class="code-line pl-8"><span class="text-emerald-300">'C++'</span>, <span class="text-emerald-300">'.NET Core'</span>, <span class="text-emerald-300">'Angular'</span>, <span class="text-emerald-300">'Flutter'</span></div>
+                            <div class="code-line pl-4">],</div>
+                            <div class="code-line pl-4"><span class="text-pink-400">solveChallenge</span>() {</div>
+                            <div class="code-line pl-8"><span class="text-pink-400">return</span> <span class="text-emerald-300">'Efficient & Clean Code'</span>;</div>
+                            <div class="code-line pl-4">}</div>
+                            <div class="code-line">};</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="py-24 relative">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16 reveal-up">
+                    <h2 class="text-3xl md:text-5xl font-bold text-white mb-4">My <span class="text-gradient-vibrant">Tech Stack</span></h2>
+                    <p class="text-slate-400 max-w-2xl mx-auto">The tools and technologies I use to bring ideas to life.</p>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-6">
+                    <!-- Skill Card 1 -->
+                    <div class="glass-card hover-glow rounded-3xl p-8 reveal-up">
+                        <div class="w-14 h-14 rounded-2xl bg-violet-500/20 text-violet-400 flex items-center justify-center mb-6">
+                            <i data-feather="code" class="w-7 h-7"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-4">Core & Logic</h3>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="skill-pill">C++</span>
+                            <span class="skill-pill">Python</span>
+                            <span class="skill-pill">Java</span>
+                            <span class="skill-pill">C#</span>
+                            <span class="skill-pill">Data Structures</span>
+                            <span class="skill-pill">Algorithms</span>
+                        </div>
+                    </div>
+
+                    <!-- Skill Card 2 -->
+                    <div class="glass-card hover-glow rounded-3xl p-8 reveal-up" style="transition-delay: 100ms;">
+                        <div class="w-14 h-14 rounded-2xl bg-cyan-500/20 text-cyan-400 flex items-center justify-center mb-6">
+                            <i data-feather="server" class="w-7 h-7"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-4">Backend</h3>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="skill-pill">.NET Core</span>
+                            <span class="skill-pill">Node.js</span>
+                            <span class="skill-pill">Express</span>
+                            <span class="skill-pill">REST APIs</span>
+                            <span class="skill-pill">SQL Server</span>
+                            <span class="skill-pill">MongoDB</span>
+                        </div>
+                    </div>
+
+                    <!-- Skill Card 3 -->
+                    <div class="glass-card hover-glow rounded-3xl p-8 reveal-up" style="transition-delay: 200ms;">
+                        <div class="w-14 h-14 rounded-2xl bg-pink-500/20 text-pink-400 flex items-center justify-center mb-6">
+                            <i data-feather="smartphone" class="w-7 h-7"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-4">Frontend & App</h3>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="skill-pill">Angular</span>
+                            <span class="skill-pill">Flutter</span>
+                            <span class="skill-pill">Dart</span>
+                            <span class="skill-pill">JavaScript</span>
+                            <span class="skill-pill">HTML/CSS</span>
+                            <span class="skill-pill">Responsive UI</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Timeline -->
+        <section id="experience" class="py-24 relative">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16 reveal-up">
+                    <h2 class="text-3xl md:text-5xl font-bold text-white mb-4">Professional <span class="text-gradient-vibrant">Journey</span></h2>
+                </div>
+
+                <div class="max-w-3xl mx-auto space-y-6">
+                    
+                    <div class="glass-card rounded-3xl p-6 md:p-8 flex flex-col md:flex-row gap-6 reveal-up hover-glow">
+                        <div class="md:w-1/4 shrink-0">
+                            <span class="inline-block px-3 py-1 rounded-full bg-violet-500/20 text-violet-400 text-xs font-bold mb-2">Jun 25 - Present</span>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-bold text-white mb-1">Instructor</h3>
+                            <p class="text-cyan-400 font-medium text-sm mb-4">Coach Academy</p>
+                            <p class="text-slate-400 text-sm leading-relaxed">Delivering well-organized problem-solving sessions focusing on cultivating analytical and critical thinking abilities among remote learners.</p>
+                        </div>
+                    </div>
+
+                    <div class="glass-card rounded-3xl p-6 md:p-8 flex flex-col md:flex-row gap-6 reveal-up hover-glow">
+                        <div class="md:w-1/4 shrink-0">
+                            <span class="inline-block px-3 py-1 rounded-full bg-pink-500/20 text-pink-400 text-xs font-bold mb-2">Nov 25 - Feb 26</span>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-bold text-white mb-1">MEAN Stack Dev</h3>
+                            <p class="text-cyan-400 font-medium text-sm mb-4">Digital Egypt Youth | NTI</p>
+                            <p class="text-slate-400 text-sm leading-relaxed">Applied RESTful APIs and MVC concepts. Achieved a perfect score of 100%, ranked among the top tier in the program.</p>
+                        </div>
+                    </div>
+
+                    <div class="glass-card rounded-3xl p-6 md:p-8 flex flex-col md:flex-row gap-6 reveal-up hover-glow">
+                        <div class="md:w-1/4 shrink-0">
+                            <span class="inline-block px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-400 text-xs font-bold mb-2">Feb 26 - Present</span>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-bold text-white mb-1">.NET Developer</h3>
+                            <p class="text-cyan-400 font-medium text-sm mb-4">Route Academy</p>
+                            <p class="text-slate-400 text-sm leading-relaxed">Built secure web APIs and server architecture using C#, .NET, ASP.NET Core, and Entity Framework.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="py-24 relative">
+            <div class="container mx-auto px-6">
+                <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6 reveal-up">
+                    <div>
+                        <h2 class="text-3xl md:text-5xl font-bold text-white mb-4">Featured <span class="text-gradient-vibrant">Projects</span></h2>
+                        <p class="text-slate-400">A collection of my best work.</p>
+                    </div>
+                    <a href="https://github.com/RofydaElghadban" target="_blank" class="text-cyan-400 font-medium hover:text-white flex items-center gap-2 transition-colors">
+                        View GitHub <i data-feather="arrow-right" class="w-4 h-4"></i>
+                    </a>
+                </div>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Project 1 -->
+                    <div class="glass-card rounded-3xl overflow-hidden group reveal-up hover-glow flex flex-col h-full">
+                        <div class="h-48 bg-gradient-to-br from-violet-600/20 to-pink-600/20 flex items-center justify-center relative overflow-hidden">
+                            <div class="absolute inset-0 bg-white/5 group-hover:bg-transparent transition-colors"></div>
+                            <i data-feather="mic" class="w-16 h-16 text-white/50 group-hover:text-white group-hover:scale-110 transition-all duration-500"></i>
+                            <div class="absolute top-4 right-4 bg-white/10 backdrop-blur-md px-3 py-1 rounded-full text-xs font-bold text-white border border-white/20">Top 5 GP</div>
+                        </div>
+                        <div class="p-6 flex flex-col flex-grow">
+                            <h3 class="text-2xl font-bold text-white mb-2 group-hover:text-cyan-400 transition-colors">AI Speech Correction</h3>
+                            <p class="text-slate-400 text-sm mb-6 flex-grow">
+                                Mobile platform diagnosing and treating speech disorders in Arabic-speaking children. Features secure real-time tracking and AI integration.
+                            </p>
+                            <div class="flex flex-wrap gap-2 pt-4 border-t border-white/5">
+                                <span class="text-xs font-medium text-pink-400">Flutter</span>
+                                <span class="text-xs font-medium text-cyan-400">AI</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="glass-card rounded-3xl overflow-hidden group reveal-up hover-glow flex flex-col h-full" style="transition-delay: 100ms;">
+                        <div class="h-48 bg-gradient-to-br from-cyan-600/20 to-emerald-600/20 flex items-center justify-center relative overflow-hidden">
+                            <div class="absolute inset-0 bg-white/5 group-hover:bg-transparent transition-colors"></div>
+                            <i data-feather="monitor" class="w-16 h-16 text-white/50 group-hover:text-white group-hover:scale-110 transition-all duration-500"></i>
+                            <a href="https://github.com/RofydaElghadban/SuperMarketProject" target="_blank" class="absolute top-4 right-4 bg-white/10 backdrop-blur-md p-2 rounded-full text-white border border-white/20 hover:bg-white/20 transition-colors"><i data-feather="external-link" class="w-4 h-4"></i></a>
+                        </div>
+                        <div class="p-6 flex flex-col flex-grow">
+                            <h3 class="text-2xl font-bold text-white mb-2 group-hover:text-cyan-400 transition-colors">SuperMarket System</h3>
+                            <p class="text-slate-400 text-sm mb-6 flex-grow">
+                                Comprehensive management operations using file-based data architectures. Includes full CRUD, role-based workflows, and authentication.
+                            </p>
+                            <div class="flex flex-wrap gap-2 pt-4 border-t border-white/5">
+                                <span class="text-xs font-medium text-violet-400">C++</span>
+                                <span class="text-xs font-medium text-pink-400">Python</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="glass-card rounded-3xl overflow-hidden group reveal-up hover-glow flex flex-col h-full" style="transition-delay: 200ms;">
+                        <div class="h-48 bg-gradient-to-br from-orange-500/20 to-pink-500/20 flex items-center justify-center relative overflow-hidden">
+                            <div class="absolute inset-0 bg-white/5 group-hover:bg-transparent transition-colors"></div>
+                            <i data-feather="globe" class="w-16 h-16 text-white/50 group-hover:text-white group-hover:scale-110 transition-all duration-500"></i>
+                        </div>
+                        <div class="p-6 flex flex-col flex-grow">
+                            <h3 class="text-2xl font-bold text-white mb-2 group-hover:text-cyan-400 transition-colors">TOURLY Website</h3>
+                            <p class="text-slate-400 text-sm mb-6 flex-grow">
+                                Exquisite responsive travel interface showcasing global destinations and luxury travel packages with optimized performance.
+                            </p>
+                            <div class="flex flex-wrap gap-2 pt-4 border-t border-white/5">
+                                <span class="text-xs font-medium text-orange-400">HTML/CSS</span>
+                                <span class="text-xs font-medium text-yellow-400">JS</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-24 relative">
+            <div class="container mx-auto px-6 relative z-10">
+                <div class="glass-card rounded-[2rem] p-8 md:p-16 max-w-5xl mx-auto reveal-up">
+                    <div class="grid lg:grid-cols-2 gap-12 items-center">
+                        <div>
+                            <h2 class="text-4xl md:text-5xl font-bold text-white mb-6">Let's build <br><span class="text-gradient-vibrant">something great.</span></h2>
+                            <p class="text-slate-400 mb-10">I'm currently looking for new opportunities. My inbox is always open whether you have a question or just want to say hi.</p>
+                            
+                            <div class="space-y-6">
+                                <a href="mailto:rofydaelghadban@gmail.com" class="flex items-center gap-4 group w-fit text-slate-300 hover:text-white transition-colors">
+                                    <div class="w-12 h-12 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center group-hover:bg-gradient-to-tr from-violet-600 to-cyan-500 group-hover:border-transparent transition-all">
+                                        <i data-feather="mail" class="w-5 h-5"></i>
+                                    </div>
+                                    <span class="font-medium">rofydaelghadban@gmail.com</span>
+                                </a>
+                                <a href="https://www.linkedin.com/in/RofydaElghadban/" target="_blank" class="flex items-center gap-4 group w-fit text-slate-300 hover:text-white transition-colors">
+                                    <div class="w-12 h-12 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center group-hover:bg-gradient-to-tr from-violet-600 to-cyan-500 group-hover:border-transparent transition-all">
+                                        <i data-feather="linkedin" class="w-5 h-5"></i>
+                                    </div>
+                                    <span class="font-medium">LinkedIn Profile</span>
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <div class="bg-black/30 p-8 rounded-3xl border border-white/5">
+                            <form class="space-y-6">
+                                <div>
+                                    <input type="text" class="w-full bg-white/5 border border-white/10 rounded-xl px-5 py-4 text-white placeholder-slate-500 focus:outline-none focus:border-cyan-400 focus:bg-white/10 transition-all font-light" placeholder="Your Name">
+                                </div>
+                                <div>
+                                    <input type="email" class="w-full bg-white/5 border border-white/10 rounded-xl px-5 py-4 text-white placeholder-slate-500 focus:outline-none focus:border-cyan-400 focus:bg-white/10 transition-all font-light" placeholder="Email Address">
+                                </div>
+                                <div>
+                                    <textarea rows="4" class="w-full bg-white/5 border border-white/10 rounded-xl px-5 py-4 text-white placeholder-slate-500 focus:outline-none focus:border-cyan-400 focus:bg-white/10 transition-all font-light resize-none" placeholder="Your Message"></textarea>
+                                </div>
+                                <button type="button" class="btn-vibrant w-full justify-center py-4 rounded-xl">Send Message</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="border-t border-white/10 py-8 text-center relative z-10 mt-12 bg-black/20">
+        <div class="container mx-auto px-6">
+            <p class="text-slate-500 text-sm">&copy; 2026 Rofyda Elghadban. Designed with passion.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
